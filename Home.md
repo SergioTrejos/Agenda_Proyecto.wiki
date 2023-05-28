@@ -16,13 +16,13 @@ El proyecto va a constar de 2 partes:
 
 Para la parte la interfaz se estarán usando los siguientes Widgets (algunos de estos, o incluso más):
 
-QCheckBox: se utilizará para ver si el evento es una rutina o un evento particular.
-QDateTimeEdit: para usar durante la creación del evento.
-QMenu: para la creación del menú inicial.
-QMessageBox: este será usado para el despliegue de la información de los eventos.
-QSplashScreen: para la pantalla de carga.
-QMainWindow: en el despliegue de la pantalla principal.
-QVBoxLayout: para poder usar cajas de texto a elegir.
+* QCheckBox: se utilizará para ver si el evento es una rutina o un evento particular.
+* QDateTimeEdit: para usar durante la creación del evento.
+* QMenu: para la creación del menú inicial.
+* QMessageBox: este será usado para el despliegue de la información de los eventos.
+* QSplashScreen: para la pantalla de carga.
+* QMainWindow: en el despliegue de la pantalla principal.
+* QVBoxLayout: para poder usar cajas de texto a elegir.
 
 Esta es una idea temprana del proyecto, y la implementación futura irá variando levemente para una mayor conveniencia, tanto del proyecto, como del usuario.
 
