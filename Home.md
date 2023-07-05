@@ -27,3 +27,22 @@ Para la parte la interfaz se estarán usando los siguientes Widgets (algunos de 
 Esta es una idea temprana del proyecto, y la implementación futura irá variando levemente para una mayor conveniencia, tanto del proyecto, como del usuario.
 
 Se estará experimentando con la creación de la aplicación para un mejor funcionamiento, y dependiendo del tiempo que se tome, se buscará crear una base de datos pequeña para un mejor funcionamiento.
+
+# Funcionalidad Inicial
+
+##Login
+![Inicio](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/2da6e6a8-afac-4279-9c5d-07e47b35dd3d)
+##Crear usuario
+![creacion de usuario](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/24f6a968-86f6-4684-82b5-4452c3cce4ab)
+##Restaurar contraseña
+![restaurar contraseña](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/d35407b6-b781-48c5-a59a-7dda3db1353a)
+##Inicio de Sesión
+![Inicio de sesion](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/b98d0956-7ce4-42b5-a2e7-be8d48c93216)
+
+# Funcionalidad Una vez dentro del programa
+##Menú principal
+![Menu principal](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/52e92d23-1a31-4b65-8f59-567eb705aac0)
+##Creación de evento
+![creacion de evento](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/67fca52c-51ef-4566-af18-1c9a414789c7)
+##Display de eventos guardados
+![Display de eventos guardados](https://github.com/SergioTrejos/Agenda_Proyecto/assets/131563663/72bc0562-0291-480f-b453-bc9940e34ac2)
